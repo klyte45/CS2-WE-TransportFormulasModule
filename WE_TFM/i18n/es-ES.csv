@@ -1,0 +1,7 @@
+key	es-ES
+::DResetConnections	Regenera los cálculos de conexiones de cada plataforma según las líneas que paran allí.
+::LResetConnections	Restablecer conexiones de plataformas
+::DResetPlatformPlacingCache	Borra el mapeo de plataforma a parada y vuelve a escanear todas las plataformas en las estaciones. No reconstruye los datos de conexión de líneas; use 'Restablecer conexiones' para eso.
+::LResetPlatformPlacingCache	Restablecer la caché de posicionamiento de la plataforma
+::TGeneral	General
+::GTroubleshooting	Solución de problemas

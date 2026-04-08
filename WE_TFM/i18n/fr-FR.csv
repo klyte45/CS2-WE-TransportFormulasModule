@@ -1,0 +1,7 @@
+key	fr-FR
+::DResetConnections	Recalcule les connexions de chaque plateforme en fonction des lignes qui y s'arrêtent.
+::LResetConnections	Réinitialiser les connexions des plateformes
+::DResetPlatformPlacingCache	Efface le mappage plateforme-arrêt et rescanne toutes les plateformes aux stations. Ne reconstruit pas les données de connexion des lignes — utilisez 'Réinitialiser les connexions' pour cela.
+::LResetPlatformPlacingCache	Réinitialiser le cache de placement de la plateforme
+::TGeneral	Général
+::GTroubleshooting	Dépannage

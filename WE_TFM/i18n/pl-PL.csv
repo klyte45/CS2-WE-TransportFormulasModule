@@ -1,0 +1,7 @@
+key	pl-PL
+::DResetConnections	Przelicza połączenia dla każdej platformy na podstawie linii zatrzymujących się na niej.
+::LResetConnections	Resetuj połączenia platform
+::DResetPlatformPlacingCache	Czyści mapowanie platforma-przystanek i ponownie skanuje wszystkie platformy na stacjach. Nie odbudowuje danych połączeń linii — do tego użyj przycisku „Resetuj połączenia”.
+::LResetPlatformPlacingCache	Zresetuj pamięć podręczną rozmieszczenia platformy
+::TGeneral	Ogólne
+::GTroubleshooting	Rozwiązywanie problemów

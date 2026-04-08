@@ -1,0 +1,7 @@
+key	en-US	pt-BR
+::DResetConnections	Regenerate the connections calculations for each platform based on lines stopping there.	Recalcula as conexões de cada plataforma baseado nas linhas conectadas ali.
+::LResetConnections	Reset platform connections	Redefinir conexões de plataformas
+::DResetPlatformPlacingCache	Clear platform-to-stop mapping and rescan all platforms at stations. Does not rebuild line connection data — use Reset connections for that.	Limpa o mapeamento plataforma-parada e revarre todas as plataformas nas estações. Não recalcula dados de conexão de linhas — use Redefinir conexões de plataformas para isso.
+::LResetPlatformPlacingCache	Reset platform placing cache	Redefinir cache de posicionamento de plataformas
+::TGeneral	General	Geral
+::GTroubleshooting	Troubleshooting	Solução de problemas

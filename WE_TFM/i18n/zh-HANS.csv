@@ -1,0 +1,7 @@
+key	zh-HANS
+::DResetConnections	根据停靠该站的线路，重新生成各平台的连接计算。
+::LResetConnections	重置平台连接
+::DResetPlatformPlacingCache	清除平台到站点的映射，并在车站重新扫描所有平台。不重建线路连接数据——请使用“重置连接”进行此操作。
+::LResetPlatformPlacingCache	重置平台放置缓存
+::TGeneral	一般
+::GTroubleshooting	故障排除

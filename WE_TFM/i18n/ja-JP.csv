@@ -1,0 +1,7 @@
+key	ja-JP
+::DResetConnections	各プラットフォームで停車する路線に基づき、接続計算を再生成します。
+::LResetConnections	プラットフォーム接続をリセット
+::DResetPlatformPlacingCache	プラットフォームから停留所へのマッピングをクリアし、各駅のすべてのプラットフォームを再スキャンします。路線接続データを再構築しません。これには「接続をリセット」を使用してください。
+::LResetPlatformPlacingCache	プラットフォーム配置キャッシュをリセット
+::TGeneral	一般
+::GTroubleshooting	トラブルシューティング

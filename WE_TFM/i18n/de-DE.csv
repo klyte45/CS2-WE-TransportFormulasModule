@@ -1,0 +1,7 @@
+key	de-DE
+::DResetConnections	Berechnet die Verbindungsdaten für jede Plattform neu, basierend auf den dort haltenden Linien.
+::LResetConnections	Plattformverbindungen zurücksetzen
+::DResetPlatformPlacingCache	Löscht die Plattform-zu-Haltestellen-Zuordnung und scannt alle Plattformen an den Bahnhöfen neu. Baut die Linienverbindungsdaten nicht neu auf – verwenden Sie „Verbindungen zurücksetzen“ dafür.
+::LResetPlatformPlacingCache	Plattform-Platzierungs-Cache zurücksetzen
+::TGeneral	Allgemein
+::GTroubleshooting	Fehlerbehebung

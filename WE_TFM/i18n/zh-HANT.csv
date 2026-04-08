@@ -1,0 +1,7 @@
+key	zh-HANT
+::DResetConnections	根據停靠該站的線路，重新產生各平台的連接計算。
+::LResetConnections	重置平台連接
+::DResetPlatformPlacingCache	清除平台到站點的映射，並在車站重新掃描所有平台。不重建線路連接數據——請使用「重置連接」進行此操作。
+::LResetPlatformPlacingCache	重置平台放置快取
+::TGeneral	一般
+::GTroubleshooting	故障排除

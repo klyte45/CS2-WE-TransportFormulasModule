@@ -1,0 +1,7 @@
+key	ko-KR
+::DResetConnections	각 플랫폼에서 정차하는 노선을 기준으로 연결 계산을 다시 생성합니다.
+::LResetConnections	플랫폼 연결 재설정
+::DResetPlatformPlacingCache	플랫폼 대 정류장 매핑을 지우고 모든 역의 플랫폼을 다시 스캔합니다. 노선 연결 데이터를 다시 구축하지 않습니다. 이 용도로는 '연결 재설정'을 사용하십시오.
+::LResetPlatformPlacingCache	플랫폼 배치 캐시 재설정
+::TGeneral	일반
+::GTroubleshooting	문제 해결

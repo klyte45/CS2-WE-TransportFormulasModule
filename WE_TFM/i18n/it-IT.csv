@@ -1,0 +1,7 @@
+key	it-IT
+::DResetConnections	Ricalcola le connessioni di ogni piattaforma in base alle linee che vi fermano.
+::LResetConnections	Reimposta connessioni piattaforme
+::DResetPlatformPlacingCache	Cancella la mappatura piattaforma-fermata e riesegue tutte le piattaforme nelle stazioni. Non ricostruisce i dati di connessione delle linee — usa 'Ripristina connessioni' per questo.
+::LResetPlatformPlacingCache	Reimposta la cache di posizionamento della piattaforma
+::TGeneral	Generale
+::GTroubleshooting	Risoluzione dei problemi
